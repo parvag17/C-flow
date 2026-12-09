@@ -18,7 +18,7 @@ A web-based tool designed to demystify C programming logic, control flow jumps, 
 
 Access the running deployment directly without any local installation:
 
-> *Production URL:* [https://tubular-pavlova-86be2c.netlify.app](https://eloquent-sfogliatella-5bde5f.netlify.app)
+> *Production URL:* [https://eloquent-sfogliatella-5bde5f.netlify.app](https://eloquent-sfogliatella-5bde5f.netlify.app)
 
 ---
 
